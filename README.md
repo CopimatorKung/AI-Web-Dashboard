@@ -22,3 +22,16 @@
    ```bash
    git clone [https://github.com/CopimatorKung/AI-Web-Dashboard.git](https://github.com/CopimatorKung/AI-Web-Dashboard.git)
    cd AI-Web-Dashboard
+2. **Setup Virtual Environment**
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate
+3. **Clone Repository**
+   ```bash
+   pip install -r requirements.txt
+4. **Environment Setup**
+   ```bash
+   GEMINI_API_KEY=your_api_key_here
+5. **Running Websites**
+   ```bash
+   streamlit run main.py
